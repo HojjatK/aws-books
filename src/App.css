@@ -1,0 +1,72 @@
+.app {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.filters {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filters input {
+  flex: 1;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+}
+
+.content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.books-list, .book-detail {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  background: #f9f9f9;
+}
+
+.books-list h2, .book-detail h2 {
+  margin-top: 0;
+  color: #555;
+}
+
+.books-list ul {
+  list-style: none;
+  padding: 0;
+}
+
+.books-list li {
+  padding: 10px;
+  margin: 5px 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.books-list li:hover {
+  background: #e8f4f8;
+}
+
+.book-detail h3 {
+  color: #333;
+  margin-top: 0;
+}
+
+.book-detail p {
+  margin: 10px 0;
+  color: #666;
+}

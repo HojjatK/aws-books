@@ -1,0 +1,31 @@
+# Dependencies
+/node_modules
+/.pnp
+.pnp.js
+
+# Build artifacts
+/build
+/dist
+/out
+.cache
+coverage
+
+# Environment variables
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# IDE and editor files
+.idea
+.vscode
+*.suo
+*.ntvsps
+*.njsproj
+*.sln
+*.vsprops
+
+# OS and system files
+.DS_Store
+Thumbs.db
